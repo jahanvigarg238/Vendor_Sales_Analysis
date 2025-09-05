@@ -87,5 +87,3 @@ Load vendor_analysis_dashboard.pbix in Power BI for interactive insights.
 
   This project is licensed under the MIT License.
 
-## 📂 Project Structure  
-
